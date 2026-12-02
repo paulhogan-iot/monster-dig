@@ -1,2 +1,5 @@
 # monster-dig
-monster-dig app public information
+Monster Dig iOS Game
+
+For support issues contact sales@iot-wireless.uk
+
